@@ -333,25 +333,28 @@ export const SettingsScreen: React.FC<{
       <AppCard>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex-1 min-w-[240px]">
-            <SectionLabel>INSTALL ON ANDROID &amp; GITHUB APK ZIP</SectionLabel>
+            <SectionLabel>INSTALL ON ANDROID &amp; DOWNLOAD APK</SectionLabel>
             <p className="text-xs text-[var(--ff-on-surface-variant)] leading-relaxed mt-1">
-              Download the GitHub-ready project zip (with Capacitor Android &amp;{' '}
-              <code className="font-mono-tabular text-[var(--ff-on-bg)]">
-                .github/workflows/build-apk.yml
-              </code>
-              ) to build an installable <strong className="text-[var(--ff-on-bg)]">.apk</strong>{' '}
-              matching this exact preview on GitHub Actions, or tap{' '}
-              <strong className="text-[var(--ff-on-bg)]">Install app</strong> in Android Chrome for
-              instant offline installation.
+              Download the compiled <strong className="text-[var(--ff-on-bg)]">FocusFlow.apk</strong>{' '}
+              matching this exact preview for Android sideloading, grab the GitHub-ready source
+              zip, or tap <strong className="text-[var(--ff-on-bg)]">Install app</strong> in Android
+              Chrome for offline PWA installation.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2 shrink-0">
+            <a
+              href="/FocusFlow.apk"
+              download="FocusFlow.apk"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--ff-primary)] text-[var(--ff-on-primary)] px-4 py-2 text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap"
+            >
+              Download FocusFlow.apk
+            </a>
             <a
               href="/focusflow-github-apk.zip"
               download="focusflow-github-apk.zip"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--ff-outline)]/45 px-3.5 py-2 text-xs font-medium text-[var(--ff-on-bg)] hover:bg-[var(--ff-surface-variant)] transition-colors whitespace-nowrap"
             >
-              Download GitHub + APK (.zip)
+              Download GitHub (.zip)
             </a>
             <PWAInstallButton />
           </div>

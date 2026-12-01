@@ -6,4 +6,5 @@ dist/
 *.log
 .playwright-cli/
 FocusFlow.apk
+public/FocusFlow.apk
 public/focusflow-github-apk.zip
