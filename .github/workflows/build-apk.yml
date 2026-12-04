@@ -1,5 +1,5 @@
 name: Build FocusFlow APK
-# Build trigger refresh requested on 2026-12-03
+# Android build workflow: use Node 22 required by Capacitor 8
 
 on:
   push:
@@ -20,11 +20,11 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
 
       - name: Install web dependencies
-        run: npm ci || npm install
+        run: npm install
 
       - name: Build FocusFlow web bundle
         run: npm run build
